@@ -89,6 +89,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Totly: https://totly.plusmobileapps.com/
   - Wolfpack+: https://wolfpack.plusmobileapps.com/
   - Chef Mate+: https://chefmate.plusmobileapps.com/
   - Blog: 

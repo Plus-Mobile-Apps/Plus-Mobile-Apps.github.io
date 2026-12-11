@@ -30,6 +30,35 @@ I'm Andrew Steinmetz. I've been a professional Android developer since 2018, spe
 <div class="app__body" markdown>
 
 <div class="app__header">
+  <img class="app__icon" src="./assets/images/apps/totly-icon.jpg" alt="Totly app icon">
+  <div>
+    <h3>Totly</h3>
+    <p class="app__subtitle">The baby tracker for the whole family</p>
+  </div>
+</div>
+
+Log sleep, nursing, bottles, diapers, growth, and medicine in a couple of taps, and see at a glance when your baby last ate or slept. Sleep and nursing timers keep running on the Lock Screen and Dynamic Island as Live Activities, Home suggests when the next nap is coming from your baby's wake windows, and Reports lays out the whole day or week as a timeline. Growth charts plot every measurement against the WHO percentiles.
+
+- **Share with your family**: invite a partner, grandparent, or nanny, and every phone sees the same logs, synced in real time
+- **Works fully offline with no account**; sign up only when you want to back up or share
+- **Built with Kotlin Multiplatform**: shared presenters with App Platform and Metro, Compose on Android, native SwiftUI on iOS, and an Apple Watch app
+
+<div class="app__links" markdown>
+[totly.plusmobileapps.com](https://totly.plusmobileapps.com/) ·
+[App Store](https://apps.apple.com/app/totly-baby-tracker/id6826430262) ·
+Google Play coming soon
+</div>
+
+</div>
+<div class="app__media">
+  <img src="./assets/images/apps/totly-home.png" alt="Totly home screen with running sleep and nursing timers and the last bottle">
+</div>
+</div>
+
+<div class="app app--reverse" markdown>
+<div class="app__body" markdown>
+
+<div class="app__header">
   <img class="app__icon" src="./assets/images/apps/chefmate-icon.jpg" alt="Chef Mate+ app icon">
   <div>
     <h3>Chef Mate+</h3>
@@ -58,7 +87,7 @@ Save a recipe from any cooking site with one tap — the photo, ingredients, and
 </div>
 </div>
 
-<div class="app app--reverse" markdown>
+<div class="app" markdown>
 <div class="app__body" markdown>
 
 <div class="app__header">
